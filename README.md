@@ -2,7 +2,7 @@
 
 I build tools at the intersection of **finance, AI, and developer experience**.
 
-CEO & Founder of [Flowistic](https://flowistic.ai) — helping financial services teams leverage AI and cloud technologies. Previously Director & Tech Lead at Allianz Global Investors. Organizer of [FinTech DevNight Frankfurt](https://fintech-dev-night.com/).
+CEO & Founder of [Flowistic](https://flowistic.ai) — helping financial services teams leverage AI and cloud technologies. Previously Director & Tech Lead at Allianz Global Investors. Organizer of [FinTeDa](https://finteda.com/).
 
 ---
 
@@ -36,4 +36,4 @@ I'm working on a series of open-source CLI tools — practical utilities powered
 
 ---
 
-<a href="https://www.linkedin.com/in/elmofatiche">LinkedIn</a> · <a href="https://flowistic.ai">flowistic.ai</a> · <a href="https://fintech-dev-night.com">FinTech DevNight</a>
+<a href="https://www.linkedin.com/in/elmofatiche">LinkedIn</a> · <a href="https://flowistic.ai">flowistic.ai</a> · <a href="https://finteda.com">FinTeDa</a>
